@@ -1,0 +1,4 @@
+{
+  "/api/omni-process/route": "app/api/omni-process/route.js",
+  "/page": "app/page.js"
+}
